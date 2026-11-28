@@ -1,16 +1,24 @@
-# flutter_application_1
+# Soil Moisture Sensor Companion App
 
-A new Flutter project.
+Flutter app that pairs with a low-cost handheld soil moisture sensor, built for farmers and citizen scientists. Published on Google Play and the Apple App Store.
 
-## Getting Started
+This app accompanies the peer-reviewed paper:
+Mane, S., Singh, G., Das, N. N., Kanungo, A., Nagpal, N., Cosh, M., & Dong, Y. (2025).
+"Development of low-cost handheld soil moisture sensor for farmers and citizen scientists."
+*Frontiers in Environmental Science*, 13. https://doi.org/10.3389/fenvs.2025.1590662
 
-This project is a starting point for a Flutter application.
+## What it does
+- Connects to the handheld sensor and reads raw measurements
+- Converts readings to soil moisture using calibrated statistical models
+- Lets users record, view and share field measurements
 
-A few resources to get you started if this is your first Flutter project:
+## My role
+I designed and built the app end to end, and developed the calibration models that
+improved measurement accuracy by 18% against field ground truth.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Tech
+Flutter / Dart · cross-platform (Android, iOS) · [add: Bluetooth / storage / any key packages]
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run locally
+flutter pub get
+flutter run
